@@ -2,7 +2,9 @@
 
 Aplicación para Windows, sencilla, con el fin de tomar notas rápidas. Las notas son persistentes, siempre visibles y se pueden gestionar desde la bandeja del sistema.
 
-![Icono](app_icon.png)
+<div align="center">
+  <img src="app_icon.png" width="200" />
+</div>
 
 ## Características
 
@@ -24,7 +26,7 @@ Aplicación para Windows, sencilla, con el fin de tomar notas rápidas. Las nota
 - `Ctrl + ,`: Abrir Configuración
 - `Ctrl + Q`: Salir de la Aplicación
 
-## Instalación y Ejecución (Desarrollo)
+## Instalación y Ejecución
 
 1.  **Clonar el repositorio**:
 
@@ -58,4 +60,4 @@ El ejecutable se generará en la carpeta `dist/`.
 
 ## Licencia
 
-Este proyecto es de código abierto. Siéntete libre de usarlo y modificarlo.
+Este proyecto es de código abierto y está en proceso de desarrollo. Siéntete libre de usarlo, modificarlo y mejorarlo. Las contribuciones son bienvenidas.
